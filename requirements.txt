@@ -1,0 +1,13 @@
+ipykernel
+streamlit
+tensorflow==2.16.2
+keras==3.5.0
+numpy>=1.26,<2
+pandas
+matplotlib
+seaborn
+scikit-learn
+Pillow
+ipykernel
+jupyter
+joblib
